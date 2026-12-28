@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="从网络安全到 AI 安全 · 实战指南与连载总目录">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#0F1D32"/>
+      <stop offset="100%" stop-color="#0A252C"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.08"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Subtle right-side decorative shield + network nodes -->
+  <g transform="translate(885, 42)">
+    <circle cx="130" cy="118" r="108" fill="#14B8A6" fill-opacity="0.06"/>
+    <circle cx="130" cy="118" r="76" fill="none" stroke="#38BDF8" stroke-opacity="0.18" stroke-dasharray="5 5"/>
+    <path d="M130 28 L206 58 L206 122 C206 170 172 204 130 220 C88 204 54 170 54 122 L54 58 Z"
+          fill="url(#shieldFill)" stroke="url(#accent)" stroke-width="2.5"/>
+    <path d="M130 50 L186 72 L186 120 C186 156 161 182 130 195 C99 182 74 156 74 120 L74 72 Z"
+          fill="none" stroke="#94A3B8" stroke-opacity="0.28" stroke-width="1.2"/>
+    <!-- Inner lock / circuit emblem -->
+    <rect x="108" y="112" width="44" height="34" rx="6" fill="#0F172A" stroke="#14B8A6" stroke-width="2"/>
+    <path d="M117 112 L117 98 C117 90 123 84 130 84 C137 84 143 90 143 98 L143 112"
+          fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="130" cy="126" r="4" fill="#14B8A6"/>
+    <line x1="130" y1="130" x2="130" y2="138" stroke="#14B8A6" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Nodes -->
+    <circle cx="32" cy="64" r="4.5" fill="#14B8A6"/>
+    <circle cx="232" cy="78" r="4.5" fill="#38BDF8"/>
+    <circle cx="218" cy="186" r="4" fill="#818CF8"/>
+    <line x1="36" y1="64" x2="54" y2="70" stroke="#14B8A6" stroke-opacity="0.6" stroke-width="1.5"/>
+    <line x1="206" y1="84" x2="227" y2="79" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
+  </g>
+
+  <!-- Eyebrow label -->
+  <g transform="translate(64, 52)">
+    <rect x="0" y="0" width="236" height="28" rx="14" fill="#14B8A6" fill-opacity="0.14" stroke="#14B8A6" stroke-opacity="0.5"/>
+    <text x="118" y="19" text-anchor="middle" fill="#5EEAD4" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" letter-spacing="0.8">XZLL SECURITY GUIDE · 长期连载</text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="64" y="136" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="800" letter-spacing="1">从网络安全到 AI 安全</text>
+
+  <!-- Subtitle -->
+  <text x="64" y="178" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="400">后端研发、SRE 与 AI 工程师的全链路攻防实战目录与自查手册</text>
+
+  <!-- 3 Pillar Pills -->
+  <g transform="translate(64, 214)">
+    <rect x="0" y="0" width="232" height="36" rx="8" fill="#0F172A" stroke="#14B8A6" stroke-opacity="0.65"/>
+    <text x="116" y="23" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">上卷 01-08 · 传统网安与云原生</text>
+
+    <rect x="248" y="0" width="248" height="36" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.65"/>
+    <text x="372" y="23" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">下卷 09-12+ · OWASP LLM &amp; Agent</text>
+
+    <rect x="512" y="0" width="214" height="36" rx="8" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.65"/>
+    <text x="619" y="23" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">ESXi 隔离靶场 · 真机实测</text>
+  </g>
+
+  <!-- Footer Author Line -->
+  <text x="64" y="286" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">作者：蝎子莱莱爱打怪 · 9 年 Java 后端与 AI 工程实践者 · 清华大学出版社签约作者</text>
+</svg>
