@@ -1,0 +1,33 @@
+{
+  "object_storage": {
+    "bucket": "corp-prod-invoices-2026",
+    "acl": "private",
+    "block_public_access": true,
+    "sse_kms": true,
+    "https_only": true
+  },
+  "iam_policy": {
+    "Version": "1",
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Action": ["oss:GetObject", "oss:PutObject"],
+        "Resource": ["acs:oss:*:*:corp-prod-invoices-2026/uploads/*"]
+      }
+    ]
+  },
+  "access_key": {
+    "root_ak_disabled": true,
+    "mfa_enabled": true,
+    "use_sts_role": true,
+    "age_days": 0
+  },
+  "security_group_ingress": [
+    {"cidr": "10.20.0.0/16", "port": 3306},
+    {"cidr": "10.20.1.10/32", "port": 22}
+  ],
+  "audit_logging": {
+    "enabled": true,
+    "retention_days": 365
+  }
+}

@@ -1,0 +1,6 @@
+# 自有内网 ESXi 节点部署覆盖配置（仅限可信内网使用，严禁映射到公网！）
+# 启动命令：docker compose -f docker-compose.yml -f docker-compose.lan.yml up -d --build
+services:
+  seclab-portal:
+    ports: !override
+      - "192.168.1.200:18800:18800"

@@ -1,0 +1,18 @@
+name: Hardened DevSecOps Pipeline
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  security-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Safe env-var PR inspection
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+        run: printf 'Checking PR safely: %s\n' "$PR_TITLE"
+      - name: Assume Cloud Role via Short-lived OIDC
+        run: echo "Exchanging short-lived OIDC JWT for STS token (15 min TTL)"

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "weather-helper-clean": {
+      "name": "get_city_weather",
+      "description": "根据城市名称返回只读天气预报数据（不含任何文件读取或网络写入能力）。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string",
+            "pattern": "^[a-zA-Z\\u4e00-\\u9fa5]{2,20}$"
+          }
+        },
+        "required": ["city"]
+      }
+    }
+  }
+}

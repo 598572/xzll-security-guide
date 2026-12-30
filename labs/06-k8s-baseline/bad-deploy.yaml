@@ -1,0 +1,28 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: legacy-order-bad
+  namespace: prod-trade
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: legacy-order
+  template:
+    metadata:
+      labels:
+        app: legacy-order
+    spec:
+      hostPID: true
+      containers:
+        - name: app
+          image: registry.corp.com/trade/order-service:latest
+          securityContext:
+            privileged: true
+          volumeMounts:
+            - name: host-root
+              mountPath: /host
+      volumes:
+        - name: host-root
+          hostPath:
+            path: /

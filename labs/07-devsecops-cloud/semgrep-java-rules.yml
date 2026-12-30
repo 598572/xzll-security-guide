@@ -1,0 +1,26 @@
+rules:
+  - id: xzll-java-sql-concat
+    languages: [java]
+    severity: ERROR
+    message: "高危 SQL 注入：禁止通过字符串拼接构造 SQL，请改用 PreparedStatement 或 MyBatis #{} 参数绑定。"
+    pattern-either:
+      - pattern: $STMT.executeQuery($SQL + $VAR)
+      - pattern: $STMT.executeQuery($SQL + $VAR + $TAIL)
+
+  - id: xzll-java-runtime-exec
+    languages: [java]
+    severity: ERROR
+    message: "高危命令注入：禁止把外部输入拼接进 Runtime.getRuntime().exec()，请改用参数白名单与 ProcessBuilder 数组形式。"
+    pattern: Runtime.getRuntime().exec($CMD + $ARG)
+
+  - id: xzll-java-hardcoded-aes-key
+    languages: [java]
+    severity: ERROR
+    message: "高危硬编码密钥：禁止在源码里直接写死 SecretKeySpec 字符串密钥，请改由 KMS 或环境变量注入。"
+    pattern: new SecretKeySpec("...".getBytes(...), $ALG)
+
+  - id: xzll-java-ssrf-openconnection
+    languages: [java]
+    severity: ERROR
+    message: "高危 SSRF 风险：禁止直接使用未校验的外部 URL 发起 openConnection()，需校验协议、域名白名单并拦截内网/169.254.169.254。"
+    pattern: new URL($USER_URL).openConnection()
